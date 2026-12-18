@@ -13,7 +13,7 @@
 **TRACE** is a framework for out-of-domain knowledge distillation (OOD-KD). A lightweight VAE-based **domain rectifier**
 maps teacher and student features into a shared rectified space. **Consensus Gradient Surgery (CGS)** resolves
 conflicts between teacher and student gradients. The student is then trained with **multi-level distillation** in the
-rectified space. The rectifier is discarded at test time.
+rectified space.
 
 ## Results
 
