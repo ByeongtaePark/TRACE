@@ -70,9 +70,7 @@ bash run_s2m.sh   # one teacher domain → multiple student domains
 bash run_vfm.sh   # CLIP / DINOv2 teacher → ResNet-34 student (224×224)
 ```
 
-`ablation` is one of `TRACE`, `hyper_search`, `nokd` and `rawkd`. To reproduce the paper, use `hyper_search`. It
-searches the adaptive EMA coefficients α (`--q`) and β (`--r`) and selects them on the validation split. Results
-are written to `model/<teacher>_to_<student>/`.
+Results are written to `model/<teacher>_to_<student>/`.
 
 ## Citation
 
