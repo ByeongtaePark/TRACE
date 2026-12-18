@@ -25,9 +25,7 @@ Accuracy averaged over three seeds (ResNet-34 → MobileNetV3-Small). See the pa
 | AuG-KD | 0.632 | 0.663 | 0.619 | 0.638 |
 | **TRACE** | **0.659** | **0.691** | **0.651** | **0.667** |
 
-## Installation
-
-Python 3.9 and an NVIDIA GPU are required.
+## Preparation
 
 ```bash
 git clone https://github.com/ByeongtaePark/TRACE.git
@@ -70,7 +68,7 @@ bash run_s2m.sh   # one teacher domain → multiple student domains
 bash run_vfm.sh   # CLIP / DINOv2 teacher → ResNet-34 student (224×224)
 ```
 
-Results are written to `model/<teacher>_to_<student>/`.
+Set `ablation=` to `TRACE`, `hyper_search`, `nokd` or `rawkd`. Results are written to `model/<teacher>_to_<student>/`.
 
 ## Citation
 
