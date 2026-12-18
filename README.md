@@ -1,6 +1,6 @@
-# Teacher-Referenced Gradient Alignment with Domain-Conflict Elimination for Out-of-Domain Knowledge Distillation
+# [WACV 2027] Teacher-Referenced Gradient Alignment with Domain-Conflict Elimination for Out-of-Domain Knowledge Distillation
 
-**Byeongtae Park\*, Seonggyeom Kim\*, Dong-Kyu Chae** · Hanyang University · **WACV 2027**
+**Byeongtae Park\*, Seonggyeom Kim\*, Dong-Kyu Chae** · Hanyang University
 
 [Project Page](https://byeongtaepark.github.io/TRACE/) · Paper (coming soon)
 
